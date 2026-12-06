@@ -2,6 +2,17 @@
 
 A local-first money tracker for Indian college students. Record pocket money, mess and hostel costs, UPI payments and cash spending. See a daily spending estimate based on the money you have, your next allowance date and bills coming due.
 
+![A student counting cash at a campus canteen](docs/media/cover.jpg)
+
+[Download the 12-second tour (MP4)](https://github.com/dabcd13/pocket-semester/raw/refs/heads/main/docs/media/tour.mp4) · Open the sample ledger and explore a personal AI spending review.
+
+<details>
+<summary>Preview a screen from the tour</summary>
+
+![The spending review in Pocket Semester](docs/media/preview.jpg)
+
+</details>
+
 ![Pocket Semester overview with sample data](docs/dashboard.png)
 
 ## Try it in your browser
