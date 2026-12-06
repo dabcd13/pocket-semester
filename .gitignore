@@ -1,0 +1,16 @@
+node_modules/
+.gradle/
+build/
+android/local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+pocket-semester-20??-??-??.json
+.DS_Store
+Thumbs.db
+
+.env
+.env.*

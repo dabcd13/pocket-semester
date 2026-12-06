@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'">
+<meta name="theme-color" content="#142c30">
+<title>Pocket Semester</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="sidebar">
+  <a href="#overview" class="brand"><span class="mark" aria-hidden="true">₹</span><span>Pocket Semester</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#overview"><span aria-hidden="true">◫</span>Overview</a>
+    <a href="#transactions"><span aria-hidden="true">⇄</span>Transactions</a>
+    <a href="#budget"><span aria-hidden="true">◉</span>Budget</a>
+    <a href="#review"><span aria-hidden="true">✦</span>AI review</a>
+    <a href="#settings"><span aria-hidden="true">⚙︎</span>Settings</a>
+  </nav>
+  <p class="local-note"><span class="dot"></span> On this device</p>
+</header>
+<main id="main">
+  <header class="top"><p id="period"></p><button class="outline" data-action="sample" id="sample-button">Try sample data</button></header>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <div id="page"></div>
+</main>
+<dialog id="editor" aria-labelledby="dialog-title">
+  <form id="transaction-form">
+    <div class="dialog-top"><h2 id="dialog-title">Add transaction</h2><button type="button" class="icon-button" data-action="close-editor" aria-label="Close">×</button></div>
+    <div id="sms-section" hidden>
+      <label for="sms">Transaction alert</label>
+      <textarea id="sms" rows="4" maxlength="4000" autocomplete="off" placeholder="Paste a completed INR transaction alert"></textarea>
+      <button type="button" class="outline" data-action="parse">Extract details</button>
+      <p class="hint" id="sms-hint">Check the amount, date and merchant before saving.</p>
+    </div>
+    <div class="fields">
+      <label class="wide">Name<input name="name" maxlength="80" required placeholder="e.g. Campus canteen"></label>
+      <label>Amount (₹)<input name="amount" inputmode="decimal" required placeholder="0.00"></label>
+      <label>Date<input name="date" type="date" required></label>
+      <label>Type<select name="kind"><option value="expense">Expense</option><option value="income">Income</option></select></label>
+      <label>Payment method<select name="method"></select></label>
+      <label class="wide">Category<select name="category"></select></label>
+    </div>
+    <p id="editor-error" role="alert"></p>
+    <button class="primary" type="submit">Save transaction</button>
+  </form>
+</dialog>
+<dialog id="confirmation" aria-labelledby="confirm-title">
+  <form method="dialog">
+    <h2 id="confirm-title">Confirm change</h2>
+    <p id="confirm-text"></p>
+    <div class="actions"><button value="cancel" autofocus>Cancel</button><button class="primary" value="confirm">Confirm</button></div>
+  </form>
+</dialog>
+<noscript>Enable JavaScript to use Pocket Semester.</noscript>
+</body></html>
